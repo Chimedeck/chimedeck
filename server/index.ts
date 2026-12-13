@@ -383,7 +383,7 @@ Bun.serve({
 
     applySecurityHeaders(headers, {
       extraFrameSrc: pluginOrigins.frameSrc,
-      extraConnectSrc: [s3ImgOrigin, 'https://sentry.jhorizon.io', ...pluginOrigins.connectSrc],
+      extraConnectSrc: [s3ImgOrigin, 'https://sentry.jhorizon.io', 'https://errors.jhorizon.io', ...pluginOrigins.connectSrc],
       extraImgSrc: [s3ImgOrigin, 'https://chimedeck.jhorizon.io', ...pluginOrigins.imageSrc],
       extraStyleSrc: isDeveloperApiDocsPath ? ['https://unpkg.com'] : [],
       extraScriptSrc: isDeveloperApiDocsPath ? ['https://unpkg.com'] : [],
